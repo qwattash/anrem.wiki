@@ -1,7 +1,7 @@
 # ANREM Documentation
 
 ## Table of Contents
-**Work in Progress**
+* [**Setup**](https://github.com/qwattash/anrem/wiki/Setup)
 
 ## Authors
 Created by Alfredo Mazzinghi (@qwattash)
